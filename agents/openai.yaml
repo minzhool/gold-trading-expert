@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gold Trading Expert"
+  short_description: "Manual XAUUSD analysis, MT5 risk checks and strategy review"
+  default_prompt: "Analyze my XAUUSD chart and identify conditional setups with risk checks."
